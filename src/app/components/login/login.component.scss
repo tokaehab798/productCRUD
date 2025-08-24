@@ -1,0 +1,12 @@
+::ng-deep .p-password-input {
+  width: 100%;    
+}
+::ng-deep .p-password .p-inputtext:enabled:focus {
+  border-color: #c21111;  
+
+}
+.my-input:focus {
+  border-color: #c21111 !important ; 
+}
+
+

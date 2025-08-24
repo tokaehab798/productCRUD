@@ -1,0 +1,4 @@
+    <button class="btn btn-warning text-white" (click)="openForm.openDrawer()" >
+      <i class="pi pi-plus" ></i> Add
+    </button>
+    <app-form #openForm (productAdded)="add($event)"></app-form>

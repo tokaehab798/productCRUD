@@ -1,0 +1,64 @@
+<p-drawer header="Edit " [(visible)]="visible" position="right">
+  <form [formGroup]="product">
+    <div class="mb-4">
+      <span class="p-float-label w-100">
+        <label for="username">Name</label>
+
+        <input
+          id="username"
+          type="text"
+          pInputText
+          class="w-100 my-input"
+          formControlName="title"
+        />
+      </span>
+      <div class="mb-4">
+        <span class="p-float-label w-100">
+          <label for="username">price</label>
+
+          <input
+            id="username"
+            type="text"
+            pInputText
+            class="w-100 my-input"
+            formControlName="price"
+          />
+        </span>
+        <span class="p-float-label w-100">
+          <label for="username">Category</label>
+
+          <input
+            id="username"
+            type="text"
+            pInputText
+            class="w-100 my-input"
+            formControlName="category"
+          />
+        </span>
+        <span class="p-float-label w-100">
+          <label for="username">Description</label>
+
+          <input
+            id="description"
+            type="text"
+            pInputText
+            class="w-100 my-input"
+            formControlName="description"
+          />
+        </span>
+        <span class="p-float-label w-100">
+          <label for="username">Image URL</label>
+
+          <input
+            id="image"
+            type="text"
+            pInputText
+            class="w-100 my-input"
+            formControlName="image"
+          />
+        </span>
+      </div>
+    </div>
+    <button class="btn btn-success" (click)="submit()">submit</button>
+  </form>
+</p-drawer>

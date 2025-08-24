@@ -1,0 +1,18 @@
+@if (loading) {
+<div class="vh-100">
+  <app-loader></app-loader>
+</div>
+} @else {
+<div class="card p-4 d-flex flex-column">
+  @if (product !== null) {
+  <div class="d-flex justify-content-center align-items-center">
+    <img [src]="product.image" class="w-fit" alt="" />
+  </div>
+  <h2>{{ product.title }}</h2>
+  <p>Price: {{ product.price }} EGP</p>
+  <p>Description: {{ product.description }}</p>
+  <p>Category: {{ product.category }}</p>
+}
+
+</div>
+}
